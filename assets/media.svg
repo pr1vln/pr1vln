@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 244" role="img" aria-label="Media: FFmpeg, MoviePy, WhisperX">
+<style>.still{display:none}@media(prefers-reduced-motion:reduce){.move{display:none}.still{display:inline}}</style>
+<rect x="1" y="1" width="598" height="242" rx="24" fill="#09090b" stroke="#27272a" stroke-width="2"/>
+
+<text x="36" y="56" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="700" fill="#fafafa">Media</text>
+<rect x="64" y="88" width="92" height="92" rx="22" fill="#18181b" stroke="#27272a" stroke-width="2"/>
+<g transform="translate(86 110) scale(2)"><path fill="#4CAF50" d="M21.72 17.91V6.5l-.53-.49L9.05 18.52l-1.29-.06L24 1.53l-.33-.95-11.93 1-5.75 6.6v-.23l4.7-5.39-1.38-.77-9.11.77v2.85l1.91.46v.01l.19-.01-.56.66v10.6c.609-.126 1.22-.241 1.83-.36L14.12 5.22l.83-.04L0 21.44l9.67.82 1.35-.77 6.82-6.74v2.15l-5.72 5.57 11.26.95.35-.94v-3.16l-3.29-.18c.434-.403.858-.816 1.28-1.23z"/></g>
+<text x="110" y="210" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#d4d4d8">FFmpeg</text>
+<rect x="254" y="88" width="92" height="92" rx="22" fill="#18181b" stroke="#27272a" stroke-width="2"/>
+<g transform="translate(276 110) scale(2)"><path fill="none" stroke="#fb923c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 4H21V20H3ZM7.500 4V20M16.500 4V20M3 9.300H7.500M3 14.700H7.500M16.500 9.300H21M16.500 14.700H21"/></g>
+<text x="300" y="210" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#d4d4d8">MoviePy</text>
+<rect x="444" y="88" width="92" height="92" rx="22" fill="#18181b" stroke="#27272a" stroke-width="2"/>
+<g transform="translate(466 110) scale(2)"><path fill="none" stroke="#4ade80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 10V14M7.500 6V18M12 2.500V21.500M16.500 7V17M21 10V14"/></g>
+<text x="490" y="210" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#d4d4d8">WhisperX</text>
+</svg>
